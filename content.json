@@ -1,0 +1,83 @@
+{
+  "fields": {
+    "name": {
+      "kn": "ಹಾಲಕೆರೆ ಶ್ರೀ ಅನ್ನದಾನೇಶ್ವರ ಸಂಸ್ಥಾನ ಮಠ",
+      "en": "Shri Annadaneshwara Samsthana Mutt, Halakere",
+      "label": "ಮಠದ ಹೆಸರು"
+    },
+    "tagline": {
+      "kn": "ಭಕ್ತಿ • ದಾಸೋಹ • ಜ್ಞಾನ • ಸೇವೆ",
+      "en": "Devotion • Dasoha • Knowledge • Service",
+      "label": "ಧ್ಯೇಯ ವಾಕ್ಯ"
+    },
+    "intro": {
+      "kn": "ಸುಮಾರು ಐದು ಶತಮಾನಗಳ ಪರಂಪರೆ, ಅನ್ನದಾಸೋಹ, ಅಕ್ಷರ ದಾಸೋಹ ಮತ್ತು ಸಮಾಜ ಸೇವೆಯ ಧಾರ್ಮಿಕ ಕೇಂದ್ರ.",
+      "en": "A spiritual centre of nearly five centuries of heritage, food service, education and community service.",
+      "label": "ಮುಖಪುಟದ ಪರಿಚಯ"
+    },
+    "posterCaption": {
+      "kn": "ಶ್ರೀಗಳ ಸುವಿಚಾರ ಭಾವಚಿತ್ರ",
+      "en": "A supplied inspirational poster of Shri Guru",
+      "label": "ಭಾವಚಿತ್ರ ಶೀರ್ಷಿಕೆ"
+    },
+    "heritage": {
+      "kn": "ಸುಮಾರು 500 ವರ್ಷ",
+      "en": "Nearly 500 years",
+      "label": "ಇತಿಹಾಸದ ವರ್ಷಗಳು"
+    },
+    "about1": {
+      "kn": "ಗದಗ ಜಿಲ್ಲೆಯ ಹಾಲಕೆರೆ ಗ್ರಾಮದಲ್ಲಿರುವ ಶ್ರೀ ಅನ್ನದಾನೇಶ್ವರ ಸಂಸ್ಥಾನ ಮಠವು ಸುಮಾರು 500 ವರ್ಷಗಳ ಇತಿಹಾಸ ಹೊಂದಿರುವ ಪ್ರಮುಖ ಧಾರ್ಮಿಕ, ದಾಸೋಹ ಮತ್ತು ಶೈಕ್ಷಣಿಕ ಕೇಂದ್ರವಾಗಿದೆ.",
+      "en": "Located in Halakere village, Gadag district, Shri Annadaneshwara Samsthana Mutt is a prominent religious, dasoha and educational centre with nearly 500 years of history.",
+      "label": "ಮಠದ ಪರಿಚಯ"
+    },
+    "about2": {
+      "kn": "ಸುಮಾರು ಐದು ಶತಮಾನಗಳ ಹಿಂದೆ ಶ್ರೀ ಅನ್ನದಾನೇಶ್ವರ ಮಹಾಸ್ವಾಮಿಗಳಿಂದ ಸ್ಥಾಪಿತವಾದ ಈ ಮಠವು ಗುರುಪರಂಪರೆ ಮತ್ತು ಶಿವಯೋಗ ಸಾಧನೆಯ ಮೂಲಕ ಹೆಸರುವಾಸಿಯಾಗಿದೆ.",
+      "en": "Founded approximately five centuries ago by Shri Annadaneshwara Mahaswamiji, the Mutt is known for its spiritual lineage and practice of Shivayoga.",
+      "label": "ಮಠದ ಇತಿಹಾಸ"
+    },
+    "food": {
+      "kn": "ಮಠವು ಅನ್ನದಾಸೋಹದ ಮೂಲಕ ಸೇವೆಯನ್ನು ಸಲ್ಲಿಸುತ್ತಾ ಬಂದಿದೆ.",
+      "en": "The Mutt continues its tradition of service through food offerings.",
+      "label": "ಅನ್ನದಾಸೋಹ"
+    },
+    "education": {
+      "kn": "ರಾಜ್ಯದ ವಿವಿಧೆಡೆ ಶಾಲಾ-ಕಾಲೇಜುಗಳ ಮೂಲಕ ಶಿಕ್ಷಣ ಸೇವೆ ಸಲ್ಲಿಸುತ್ತಿದೆ. ಗಜೇಂದ್ರಗಡ ಭಾಗದಲ್ಲಿಯೂ ಮಠದ ಅಧೀನದಲ್ಲಿ ಶಿಕ್ಷಣ ಸಂಸ್ಥೆಗಳು ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತಿವೆ.",
+      "en": "The Mutt serves through schools and colleges across the state, including educational institutions in the Gajendragad region.",
+      "label": "ಅಕ್ಷರ ದಾಸೋಹ"
+    },
+    "service": {
+      "kn": "ಸರ್ವಧರ್ಮ ಸಮನ್ವಯ, ಧಾರ್ಮಿಕ ಕಾರ್ಯಕ್ರಮಗಳು ಮತ್ತು ಸಮಾಜಮುಖಿ ಚಟುವಟಿಕೆಗಳ ಮೂಲಕ ಭಕ್ತರನ್ನು ಒಗ್ಗೂಡಿಸುತ್ತಿದೆ.",
+      "en": "Interfaith harmony, religious programmes and community-oriented activities bring devotees together.",
+      "label": "ಸಾಮಾಜಿಕ ಸೇವೆ"
+    },
+    "address": {
+      "kn": "ಹಾಲಕೆರೆ ಗ್ರಾಮ, ಗದಗ ಜಿಲ್ಲೆ, ಕರ್ನಾಟಕ",
+      "en": "Halakere village, Gadag district, Karnataka",
+      "label": "ವಿಳಾಸ"
+    }
+  },
+  "phone": "9900491964",
+  "images": {
+    "logo": "",
+    "poster": "",
+    "building": ""
+  },
+  "gallery": [
+    {
+      "src": "original:building",
+      "kn": "ಶ್ರೀ ಮಠದ ಭಾವಚಿತ್ರ",
+      "en": "The Mutt"
+    },
+    {
+      "src": "original:poster",
+      "kn": "ಶ್ರೀಗಳ ಸುವಿಚಾರ ಭಾವಚಿತ್ರ",
+      "en": "Inspirational poster"
+    },
+    {
+      "src": "original:logo",
+      "kn": "ಮಠದ ಲೋಗೋ ಮತ್ತು ಗುರುಪರಂಪರೆ",
+      "en": "Mutt emblem and lineage"
+    }
+  ],
+  "posts": []
+}
