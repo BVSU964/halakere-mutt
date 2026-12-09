@@ -60,18 +60,13 @@
   "images": {
     "logo": "",
     "poster": "uploads/f7d2f11a-8682-4d9b-bc23-08328965ed77.jpg",
-    "building": ""
+    "building": "uploads/0af3d52a-2a08-4280-bedd-314fdc93fcf6.jpg"
   },
   "gallery": [
     {
-      "src": "original:building",
-      "kn": "ಶ್ರೀ ಮಠದ ಭಾವಚಿತ್ರ",
-      "en": "The Mutt"
-    },
-    {
       "src": "original:poster",
-      "kn": "ಶ್ರೀಗಳ ಸುವಿಚಾರ ಭಾವಚಿತ್ರ",
-      "en": "Inspirational poster"
+      "kn": "ಪೂಜ್ಯ ಜಗದ್ಗುರು ಮಹಾ ಸನ್ನಿಧಿಯವರು",
+      "en": ""
     },
     {
       "src": "original:logo",
@@ -80,18 +75,28 @@
     },
     {
       "src": "uploads/b2e58fce-3440-47c9-9af9-090f28aa0923.jpg",
-      "kn": "ಹಂಪಿಹೇಮಕೂಟ ಶೂನ್ಯಸಿಂಹಾಸನಾಧೀಶ್ವರ ಪೂಜ್ಯಶ್ರೀ ಜಗದ್ಗುರು ಕೊಟ್ಟೂರು ಬಸವಲಿಂಗ ಮಹಾಸ್ವಾಮಿಗಳ",
-      "en": ""
+      "kn": "ಪ್ರಸ್ತುತ ಪೀಠಾಧ್ಯಕ್ಷರು ಹಂಪಿಹೇಮಕೂಟ ಶೂನ್ಯಸಿಂಹಾಸನಾಧೀಶ್ವರ ಪೂಜ್ಯಶ್ರೀ ಜಗದ್ಗುರು ಕೊಟ್ಟೂರು ಬಸವಲಿಂಗ ಮಹಾಸ್ವಾಮಿಗಳವರು",
+      "en": "\"The present Peethadhyaksha (Pontiff), Shunyasimhasanadhishwara of Hampi Hemakuta, Poojyashri Jagadguru Kotturu Basavalinga Mahaswamiji\""
     },
     {
       "src": "uploads/0015039d-213e-460a-b092-895d8739a49c.jpg",
-      "kn": "ಪೂಜ್ಯಶ್ರೀ ಜಗದ್ಗುರು ಡಾ. ಸಂಗನಬಸವ ಮಹಾಸ್ವಾಮಿಗಳವರ",
+      "kn": "ಪೂಜ್ಯಶ್ರೀ ಜಗದ್ಗುರು ಡಾ. ಸಂಗನಬಸವ ಮಹಾಸ್ವಾಮಿಗಳವರು",
+      "en": ""
+    },
+    {
+      "src": "uploads/453c9a53-333c-4498-a6f2-47616c8cf6ed.jpg",
+      "kn": "ಪೂಜ್ಯಶ್ರೀ ಹಿರಿಯ ಅನ್ನದಾನ ಮಹಾಸ್ವಾಮಿಗಳವರು",
+      "en": ""
+    },
+    {
+      "src": "uploads/cd26aa87-1d85-4606-9d9a-79c518780e2e.jpg",
+      "kn": "ಪೂಜ್ಯಶ್ರೀ ಗುರು ಅನ್ನದಾನ ಮಹಾಸ್ವಾಮಿಗಳವರು",
       "en": ""
     }
   ],
   "posts": [
     {
-      "type": "event",
+      "type": "video",
       "date": "2026-12-12",
       "kn": "ಶ್ರೀ ಜಗದ್ಗುರು ಕೊಟ್ಟೂರೇಶ್ವರ ಜಾತ್ರಾ ಮಹೋತ್ಸವ",
       "en": "",
@@ -100,5 +105,16 @@
       "src": "uploads/ad9dbff2-5f1a-400f-a8d7-e99b75aacba3.jpg",
       "url": ""
     }
-  ]
+  ],
+  "ticker": {
+    "enabled": true,
+    "kn": "ಹಾಲಕೆರೆ ಶ್ರೀ ಅನ್ನದಾನೇಶ್ವರ ಸಂಸ್ಥಾನ ಮಠದ ಅಧಿಕೃತ ವೆಬ್‌ಸೈಟ್‌ಗೆ ಭಕ್ತಾದಿಗಳಿಗೆ ಹಾರ್ದಿಕ ಸ್ವಾಗತ. 🌺 ಶ್ರೀ ಗುರುಗಳ ಕೃಪಾಶೀರ್ವಾದ ಸರ್ವರ ಮೇಲಿರಲಿ. ಭಕ್ತಿ • ದಾಸೋಹ • ಶಿಕ್ಷಣ • ಸಮಾಜಸೇವೆ | ಮಠದ ಧಾರ್ಮಿಕ ಕಾರ್ಯಕ್ರಮಗಳು, ವಿಶೇಷ ಸುದ್ದಿಗಳು ಹಾಗೂ ಇತ್ತೀಚಿನ ಮಾಹಿತಿಗಾಗಿ ನಮ್ಮ ವೆಬ್‌ಸೈಟ್ ಮತ್ತು ಸಾಮಾಜಿಕ ಜಾಲತಾಣಗಳನ್ನು ಅನುಸರಿಸಿ.",
+    "en": ""
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/GnanadaniAnnadani",
+    "youtube": "https://www.youtube.com/@shrimathhalakere",
+    "whatsapp": "https://www.whatsapp.com/channel/0029Va5U3NJ6rsQjoVlzGY1B",
+    "instagram": "https://www.instagram.com/shri_math_halakere_seva_samith?lqvp=ZWM5dmlzbjZ5aWcz"
+  }
 }
