@@ -75,13 +75,8 @@
     },
     {
       "src": "uploads/b2e58fce-3440-47c9-9af9-090f28aa0923.jpg",
-      "kn": "ಪ್ರಸ್ತುತ ಪೀಠಾಧ್ಯಕ್ಷರು ಹಂಪಿಹೇಮಕೂಟ ಶೂನ್ಯಸಿಂಹಾಸನಾಧೀಶ್ವರ ಪೂಜ್ಯಶ್ರೀ ಜಗದ್ಗುರು ಕೊಟ್ಟೂರು ಬಸವಲಿಂಗ ಮಹಾಸ್ವಾಮಿಗಳವರು",
-      "en": "\"The present Peethadhyaksha (Pontiff), Shunyasimhasanadhishwara of Hampi Hemakuta, Poojyashri Jagadguru Kotturu Basavalinga Mahaswamiji\""
-    },
-    {
-      "src": "uploads/0015039d-213e-460a-b092-895d8739a49c.jpg",
-      "kn": "ಪೂಜ್ಯಶ್ರೀ ಜಗದ್ಗುರು ಡಾ. ಸಂಗನಬಸವ ಮಹಾಸ್ವಾಮಿಗಳವರು",
-      "en": ""
+      "kn": "ಪ್ರಸ್ತುತ ಪೀಠಾಧ್ಯಕ್ಷರು ಶ್ರೀ ಮ.ನಿ.ಪ್ರ ಜಗದ್ಗುರು ಮುಪ್ಪಿನ ಬಸವಲಿಂಗ ಮಹಾಸ್ವಾಮಿಗಳವರು",
+      "en": "\"The present Peethadhyaksha (Pontiff), Shri Jagdguru Muppina Basavalinga Mahaswamiji's"
     },
     {
       "src": "uploads/453c9a53-333c-4498-a6f2-47616c8cf6ed.jpg",
@@ -92,6 +87,11 @@
       "src": "uploads/cd26aa87-1d85-4606-9d9a-79c518780e2e.jpg",
       "kn": "ಪೂಜ್ಯಶ್ರೀ ಗುರು ಅನ್ನದಾನ ಮಹಾಸ್ವಾಮಿಗಳವರು",
       "en": ""
+    },
+    {
+      "src": "uploads/850f79d1-281e-4fea-bbab-80c73f468c0d.jpg",
+      "kn": "ಪೂಜ್ಯಶ್ರೀ ಮ. ನಿ. ಪ್ರ ಡಾ. ಅಭಿನವ ಅನ್ನದಾನ ಮಹಾಸ್ವಾಮಿಗಳವರು",
+      "en": "Poojyashri Ma. Ni. Pra. Dr. Abhinava Annadana Mahaswamiji"
     }
   ],
   "posts": [
@@ -109,7 +109,7 @@
   "ticker": {
     "enabled": true,
     "kn": "ಹಾಲಕೆರೆ ಶ್ರೀ ಅನ್ನದಾನೇಶ್ವರ ಸಂಸ್ಥಾನ ಮಠದ ಅಧಿಕೃತ ವೆಬ್‌ಸೈಟ್‌ಗೆ ಭಕ್ತಾದಿಗಳಿಗೆ ಹಾರ್ದಿಕ ಸ್ವಾಗತ. 🌺 ಶ್ರೀ ಗುರುಗಳ ಕೃಪಾಶೀರ್ವಾದ ಸರ್ವರ ಮೇಲಿರಲಿ. ಭಕ್ತಿ • ದಾಸೋಹ • ಶಿಕ್ಷಣ • ಸಮಾಜಸೇವೆ | ಮಠದ ಧಾರ್ಮಿಕ ಕಾರ್ಯಕ್ರಮಗಳು, ವಿಶೇಷ ಸುದ್ದಿಗಳು ಹಾಗೂ ಇತ್ತೀಚಿನ ಮಾಹಿತಿಗಾಗಿ ನಮ್ಮ ವೆಬ್‌ಸೈಟ್ ಮತ್ತು ಸಾಮಾಜಿಕ ಜಾಲತಾಣಗಳನ್ನು ಅನುಸರಿಸಿ.",
-    "en": ""
+    "en": "Welcome to the official website of Shri Annadaneshwara Samsthana Mutt, Halakere. May the blessings of Shri Guru be upon everyone. Devotion • Dasoha • Education • Social Service | Follow our website and social media channels for the latest news, spiritual events and updates."
   },
   "social": {
     "facebook": "https://www.facebook.com/GnanadaniAnnadani",
